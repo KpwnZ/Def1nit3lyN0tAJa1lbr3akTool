@@ -36,6 +36,7 @@ Tested on:
   - iOS 16.6 Beta 1 (Build 20G5026e)
 - iPad 6
   - iOS 16.5
+  - iOS 16.1
 
 ## Known issues
 
